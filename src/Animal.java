@@ -81,7 +81,7 @@ public class Animal {
     public void swim(int distance){
         if (distance < 0) {
             System.out.println(name + " Не пойдет плавать ");
-        } else if (distance == 0){
+        } else if (maxswim == 0){
             System.out.println(name + " Не умеет плавать ");
         } else if (distance <= maxswim) {
             System.out.println(name + " проплыл " + distance + " м.");

@@ -3,19 +3,17 @@ public class Main {
     public static void main(String[] args) {
 
         // Создаём животных
-        Animal.Cat[] cats = {
-                new Animal.Cat("Кузя", 15),
-                new Animal.Cat("Мурзик", 10)
-        };
+        Animal.Cat[] cats = new Animal.Cat[2];
+        cats[0] = new Animal.Cat("Кузя", 15);
+        cats[1] = new Animal.Cat("Мурзик", 10);
+
 
         Animal.Dog dog = new Animal.Dog("Бобик");
 
         Animal.Bowl bowl = new Animal.Bowl(20);
 
         feedCats(cats, bowl);
-
         RunAndSwim(cats, dog);
-
         printAnimalCount();
     }
 
@@ -25,17 +23,15 @@ public class Main {
         }
 
         for (Animal.Cat cat : cats) {
-            System.out.println(cat.name + " " +
-                    (cat.hunger ? "Голоден" : "Сыт"));
+            System.out.println(cat.name + " " + (cat.hunger ? "Голоден" : "Сыт"));
         }
-
         System.out.println("Осталось еды: " + bowl.food);
     }
 
     public static void RunAndSwim(Animal.Cat[] cats, Animal.Dog dog) {
         for (Animal.Cat cat : cats) {
             cat.run(150);
-            cat.swim(0);
+            cat.swim(5);
         }
 
         dog.run(500);
