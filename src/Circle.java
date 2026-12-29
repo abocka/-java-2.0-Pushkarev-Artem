@@ -11,18 +11,22 @@ public class Circle implements Shape {
         this.bordercolor = bordercolor;
     }
 
+    @Override
     public double square() {
         return PI * (radius * radius);
     }
 
+    @Override
     public double Perimetr() {
         return 2 * PI * radius;
     }
 
+    @Override
     public String getFillcolor() {
         return fillcolor;
     }
 
+    @Override
     public String getBordercolor() {
         return bordercolor;
     }

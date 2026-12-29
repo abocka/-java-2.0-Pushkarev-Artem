@@ -11,18 +11,21 @@ public class Rectangle implements Shape {
         this.bordercolor = bordercolor;
     }
 
+    @Override
     public double square() {
         return a * b;
     }
-
+    @Override
     public double Perimetr() {
         return 2 * (a + b);
     }
 
+    @Override
     public String getFillcolor() {
         return fillcolor;
     }
 
+    @Override
     public String getBordercolor() {
         return bordercolor;
     }
