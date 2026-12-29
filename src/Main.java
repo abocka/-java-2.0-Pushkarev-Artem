@@ -2,7 +2,6 @@ public class Main {
 
     public static void main(String[] args) {
 
-        // Создаём животных
         Animal.Cat[] cats = new Animal.Cat[2];
         cats[0] = new Animal.Cat("Кузя", 15);
         cats[1] = new Animal.Cat("Мурзик", 10);
