@@ -9,14 +9,14 @@ public class Main {
 
         Animal.Dog dog = new Animal.Dog("Бобик");
 
-        Animal.Bowl bowl = new Animal.Bowl(20);
+        Bowl bowl = new Bowl(20);
 
         feedCats(cats, bowl);
         RunAndSwim(cats, dog);
         printAnimalCount();
     }
 
-    public static void feedCats(Animal.Cat[] cats, Animal.Bowl bowl) {
+    public static void feedCats(Animal.Cat[] cats, Bowl bowl) {
         for (Animal.Cat cat : cats) {
             cat.eat(bowl);
         }
